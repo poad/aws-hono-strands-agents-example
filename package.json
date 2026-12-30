@@ -12,11 +12,11 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@stylistic/eslint-plugin": "^6.1.0",
+    "@stylistic/eslint-plugin": "^6.1.1",
     "@types/aws-lambda": "^8.10.166",
     "@types/node": "^26.6.12",
     "@typescript/native": "npm:typescript@^7.0.2",
-    "aws-cdk": "^2.1151.0",
+    "aws-cdk": "^2.1152.0",
     "esbuild": "^0.28.2",
     "eslint": "^10.17.0",
     "eslint-import-resolver-typescript": "^4.4.6",
