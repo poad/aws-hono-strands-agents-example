@@ -26,11 +26,11 @@
     "tsx": "^4.23.16",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "typescript-eslint": "^8.77.0",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "@aws-lambda-powertools/logger": "^2.37.0",
+    "@aws-lambda-powertools/logger": "^2.38.0",
     "@dotenvx/dotenvx": "^2.38.2",
     "@hono/aws-lambda": "^1.0.3",
     "@hono/otel": "^1.4.1",
@@ -51,7 +51,7 @@
     "@opentelemetry/sdk-trace-base": "^2.12.2",
     "@opentelemetry/sdk-trace-node": "^2.12.2",
     "@opentelemetry/semantic-conventions": "^1.45.0",
-    "@strands-agents/sdk": "^1.29.0",
+    "@strands-agents/sdk": "^1.30.0",
     "aws-cdk-lib": "^2.279.0",
     "constructs": "^10.8.1",
     "hono": "^5.0.5",
